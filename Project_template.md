@@ -425,6 +425,10 @@ You can see 21 for the upstream_rq_pending_overflow value which means 21 calls s
 
 Приложите скриншот работы circuit breaker'а
 
+![Circuit breaker movies-service](screenshots/istio-circuit-breaker-movies.png)
+
+![Circuit breaker  monolith](screenshots/istio-circuit-breaker-monolith.png)
+
 Удаляем все
 ```bash
 istioctl uninstall --purge
